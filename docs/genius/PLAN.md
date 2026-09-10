@@ -11,7 +11,7 @@ Not a rush job. Runs in the Cowork session via Chrome, in bursts.
 - Artist page: https://genius.com/artists/Layers-of-meta — **Verified Artist**
   (@mediajunkie), artist bio present ("History of Layers of Meta, Volume 1").
 - Album page: https://genius.com/albums/Layers-of-meta/No-one-does-it-solo-only
-  — album bio present (verified), credits present. **4 of 12 tracks exist.**
+  — album bio present (verified), credits present. **All 12 tracks exist (8 added 2026-09-10).**
 - No lyric annotations exist on any song yet. One song bio exists (Sham Song,
   pasted from the site's Song Notes).
 - xian has edit rights (earned at initial upload, after interacting with a mod).
@@ -34,9 +34,9 @@ Not a rush job. Runs in the Cowork session via Chrome, in bursts.
 | 7 | Memory Lane | https://genius.com/Layers-of-meta-memory-lane-lyrics | ✅ | — | — |
 | 8 | The Long Haired Kings | https://genius.com/Layers-of-meta-the-long-haired-kings-lyrics | ✅ | — | — |
 | 9 | Moses Took Us to the Water | https://genius.com/Layers-of-meta-moses-took-us-to-the-water-lyrics | ✅ | — | — |
-| 10 | Some Other Time | ❌ not created | | | |
-| 11 | Down to the Mountain | ❌ not created | | | |
-| 12 | The Ghost Door | ❌ not created | | | |
+| 10 | Some Other Time | https://genius.com/Layers-of-meta-some-other-time-lyrics | ✅ | — | — |
+| 11 | Down to the Mountain | https://genius.com/Layers-of-meta-down-to-the-mountain-lyrics | ✅ | — | — |
+| 12 | The Ghost Door | https://genius.com/Layers-of-meta-the-ghost-door-lyrics | ✅ | — | — |
 
 Conventions observed on the 4 existing pages (match them for the other 8):
 - Section tags in square brackets on their own line: `[Verse]`, `[Chorus]`,
@@ -80,17 +80,28 @@ specific, sourced, non-obvious explanation over paraphrase).
 xian selects lyric ranges on Genius and pastes/adapts the proposals by his own
 judgment. Loom can stage a clipboard-ready version per song on request.
 
+## NEXT — for xian (≈2 min, needs a real mouse)
+Genius's tracklist editor is drag-and-drop and ignores synthetic drags, so the
+8 new songs sit in an "Unnumbered" bucket under the album. To fix:
+1. Open https://genius.com/albums/Layers-of-meta/No-one-does-it-solo-only
+2. Click **Edit Tracklist** → drag each row from "Unnumbered" onto the
+   "DROP HERE TO ADD AS TRACK N" bar, in this order: Carnegie Hill, Dirty Ol'
+   Sunshine, Memory Lane, The Long Haired Kings, Moses Took Us to the Water,
+   Some Other Time, Down to the Mountain, The Ghost Door
+3. Click **Save**.
+
 ## Open questions for xian
-- Saint Lucifer is listed as "(Ft. Robert Wade)" on Genius; no other song has
-  a featured artist though the same people sing on several. Intentional, or a
-  form artifact to remove?
-- Should the 8 new songs get any per-song release date other than the album's
-  June 11, 2025? (Site lyric copyrights vary 2022–2023; Genius wants release.)
-- Song bio: paste the site's Song Notes verbatim on all 12 (Sham Song
-  precedent), or only where you'd write something Genius-specific?
+- ~~Saint Lucifer featuring~~ — answered: it was the single; only track with a featuring.
+- ~~Release dates~~ — answered: all share June 11, 2025.
+- ~~Song bios~~ — answered: use Song Notes as bio on all 12, but Loom reviews
+  each for tone/context first and flags where an edit is warranted (→ next step).
+- New Genius artist entities created during credits (didn't exist): Joe Kyle
+  Jr., Sarah Gronquist, Amyellyn Kessler. Worth a glance that they're not
+  duplicates of existing pages under variant spellings.
 
 ## Log
 - 2026-09-10 (Step 1 running) — Carnegie Hill + Dirty Ol' Sunshine created with lyrics, full credits, Recorded At, language, album, date. Findings: artist-side Add Song form = https://genius.com/songs/new; per-instrument credits go in via Edit Metadata → "Add additional credits" (roles must already exist in Genius's list — "Electric Ukulele" doesn't, "Ukulele" does); Recorded At + Language live under Tags, Albums & Metadata. New songs land on the album with NO track number — fix once at the end via album page → Edit Tracklist. "Mark Lyrics Complete" button state unverified.
+- 2026-09-10 (cont. 2) — Some Other Time, Down to the Mountain, The Ghost Door created. **Step 1 lyrics+credits complete for all 12.** Tracklist numbering blocked on drag-and-drop (see NEXT). Remaining Step 1 item: song bios (11 of 12 lack one) — pending Loom's per-song review of Song Notes.
 - 2026-09-10 (cont.) — Memory Lane, The Long Haired Kings, Moses Took Us to the Water created with full credits. Created a new Genius artist entity "Joe Kyle Jr." (none existed; a bare "Joe Kyle" exists but is presumably someone else). Role-name mappings used: upright bass → "Double Bass"; electric ukulele → "Ukulele"; shakers → "Shaker"; hand brushes → "Percussion".
 - 2026-09-10 — Scouting pass done (inventory above); site corpus pulled;
   plan written. Next: xian logs into Genius in Chrome → Step 1 begins with
