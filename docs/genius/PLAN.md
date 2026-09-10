@@ -29,8 +29,8 @@ Not a rush job. Runs in the Cowork session via Chrome, in bursts.
 | 2 | Sham Song (Chanson) | https://genius.com/Layers-of-meta-sham-song-chanson-lyrics | ✅ | ✅ (site notes) | — |
 | 3 | Saint Lucifer | https://genius.com/Layers-of-meta-saint-lucifer-lyrics | ✅ | — | — |
 | 4 | Giving Zoo Wolves Lessons in Music | https://genius.com/Layers-of-meta-giving-zoo-wolves-lessons-in-music-lyrics | ✅ | — | — |
-| 5 | Carnegie Hill | ❌ not created | | | |
-| 6 | Dirty Ol' Sunshine | ❌ not created | | | |
+| 5 | Carnegie Hill | https://genius.com/Layers-of-meta-carnegie-hill-lyrics | ✅ | — | — |
+| 6 | Dirty Ol' Sunshine | https://genius.com/Layers-of-meta-dirty-ol-sunshine-lyrics | ✅ | — | — |
 | 7 | Memory Lane | ❌ not created | | | |
 | 8 | The Long Haired Kings | ❌ not created | | | |
 | 9 | Moses Took Us to the Water | ❌ not created | | | |
@@ -90,6 +90,7 @@ judgment. Loom can stage a clipboard-ready version per song on request.
   precedent), or only where you'd write something Genius-specific?
 
 ## Log
+- 2026-09-10 (Step 1 running) — Carnegie Hill + Dirty Ol' Sunshine created with lyrics, full credits, Recorded At, language, album, date. Findings: artist-side Add Song form = https://genius.com/songs/new; per-instrument credits go in via Edit Metadata → "Add additional credits" (roles must already exist in Genius's list — "Electric Ukulele" doesn't, "Ukulele" does); Recorded At + Language live under Tags, Albums & Metadata. New songs land on the album with NO track number — fix once at the end via album page → Edit Tracklist. "Mark Lyrics Complete" button state unverified.
 - 2026-09-10 — Scouting pass done (inventory above); site corpus pulled;
   plan written. Next: xian logs into Genius in Chrome → Step 1 begins with
   Carnegie Hill.
