@@ -197,3 +197,6 @@ dotenv.txt
 *.env
 .env
 *.env
+
+# raw fetched HTML for the Genius corpus (regenerable)
+docs/genius/site-corpus/*.html
