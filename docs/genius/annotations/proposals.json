@@ -1,0 +1,663 @@
+[
+ {
+  "n": 1,
+  "slug": "all-i-know",
+  "title": "All I Know",
+  "url": "https://genius.com/Layers-of-meta-all-i-know-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim** (drop the photo). It's complete, warm, and already explains the album title. *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "all-i-know-1",
+    "lines": "\"If I were a magician, I'll tell you what I'd do\" (Verse 1, first line)",
+    "text": "The whole song grew from a Christmas request. Asked what he wanted, the songwriter's nephew and godson Finn said \"Write me a song,\" and when prompted for two or three words to work from, sent back: \"Magician, time travel, stand mixer.\" Each verse takes one of the three in turn.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "all-i-know-2",
+    "lines": "\"If I were a time traveler I know just when I'd go\" (Verse 2, first line)",
+    "text": "Second of Finn's three prompts (\"magician, time travel, stand mixer\"). The time machine that \"turned out to be fake\" rhymes the verse back into the magician's illusions of verse one — every superpower on offer is a trick.",
+    "source": "[notes] + [inference] (the \"every power is a trick\" reading is Loom's)",
+    "question": false
+   },
+   {
+    "id": "all-i-know-3",
+    "lines": "\"No one does it solo only / Everyone gets sad and lonely\"",
+    "text": "The line that named the album. Producer David Gans argued this song was \"the heart of the record\" and the source of its title, and that it should open the album — which it does.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "all-i-know-4",
+    "lines": "\"And left me with a craving for your famous pirate cake\"",
+    "text": "*Ask xian:* is pirate cake a real family thing? (Reads like an in-joke for Finn; worth one sentence if so.)",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "all-i-know-5",
+    "lines": "\"I've never been to Narnia / Nor met the Pevensies\"",
+    "text": "The Pevensies are the four siblings of C.S. Lewis's *Narnia* books — kid-lit for a song written for a kid. Paired with the pirate \"book\" and the Jolly Roger, the bridge is a list of adventures the narrator admits he hasn't had.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "all-i-know-6",
+    "lines": "\"A stand mixer fully charged with electricity / ... / Sent to you in a time machine from 1959\"",
+    "text": "Third prompt, \"stand mixer,\" and it folds the other two back in (magic, time travel). The studio project for this song was titled \"Stand up Mixer\" in the session files. *Ask xian:* why 1959 — a specific mixer, or just the rhyme?",
+    "source": "[notes] for the prompt; [xian] for the project name (WORKLOG); year is [inference]/question",
+    "question": true
+   },
+   {
+    "id": "all-i-know-7",
+    "lines": "whole song (song-level fact, could attach to the title or first chorus)",
+    "text": "Recorded at Goody Sound, Oakland, across ten sessions from August 2023 to February 2025: basic tracks with David Gans on electric guitar and Robert Wade on bass, then Javier Navarrette's congas and shakers, a Gans guitar solo, a replaced lead vocal, ukulele fills, Lorna Kollmeyer's backing vocals, and finally the ukulele re-amped through a Magnatone with a ribbon mic.",
+    "source": "[session]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "sham-song-chanson",
+  "title": "Sham Song (Chanson)",
+  "url": "https://genius.com/Layers-of-meta-sham-song-chanson-lyrics",
+  "bio": "Already on Genius (Song Notes, quoted, \"from layersofmeta.com:\"). No change.",
+  "entries": [
+   {
+    "id": "sham-song-chanson-1",
+    "lines": "title / \"(Chanson)\"",
+    "text": "*Chanson* is simply French for \"song\" — so the parenthetical is one more sham: a fancy word for the plain thing, exactly the joke the verses make with shamrock/real rock, shampoo/real poo, champagne/real pain, chamois/real me, shanty/real tea.",
+    "source": "[inference] (obvious enough to state as fact)",
+    "question": false
+   },
+   {
+    "id": "sham-song-chanson-2",
+    "lines": "\"Well, I found a shamrock / But I was looking for a real rock\"",
+    "text": "The couplets came first, before the songwriter thought of himself as a songwriter — written in the shower, riffing on a quip from an old *M\\*A\\*S\\*H* episode and \"traditional japes about real pain and sham friends.\" The chorus was carved out of them later, which is when it became a song.",
+    "source": "[notes] — *ask xian:* which M\\*A\\*S\\*H line? Worth naming if he remembers.",
+    "question": false
+   },
+   {
+    "id": "sham-song-chanson-3",
+    "lines": "\"So I wrote a sham song / Before I ever wrote a real song\"",
+    "text": "Literally true: this predates the first song written on purpose for the album. The songwriter calls it a \"dad joke or real song\" and placed it second on the record \"to ease people further into the collection.\"",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "sham-song-chanson-4",
+    "lines": "\"Yes, I drink champagne / Because I never feel real pain\"",
+    "text": "The \"sham pain / real pain\" pun is the oldest joke in the set and the one that seeded the others.",
+    "source": "[notes] (\"traditional japes about real pain\") + [inference]",
+    "question": false
+   },
+   {
+    "id": "sham-song-chanson-5",
+    "lines": "\"(doesn't go real long)\" (final chorus)",
+    "text": "The \"ad lib\" vocal on the final chorus was added October 9, 2024, the same session Lorna Kollmeyer and David Gans cut the harmony vocals that, per the songwriter, took the track \"from novelty to serious fun.\"",
+    "source": "[session] + [people: Lorna Kollmeyer]",
+    "question": false
+   },
+   {
+    "id": "sham-song-chanson-6",
+    "lines": "song-level (intro)",
+    "text": "The instrumental intro is a melodic figure the songwriter used to play solo on ukulele. David Gans called it an obbligato; bassist Joe Kyle Jr. reported that friends in New Orleans call the same thing an \"obble-gobble.\" Joe Craven doubles its second half on mandolin — once they worked out that a harmony note in the solo version was fighting his part a third up.",
+    "source": "[notes]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "saint-lucifer",
+  "title": "Saint Lucifer",
+  "url": "https://genius.com/Layers-of-meta-saint-lucifer-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim.** It's the best origin story on the site (lick → line → band → organ). *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "saint-lucifer-1",
+    "lines": "\"I dreamed I saw Saint Lucifer / Alive as you and me\"",
+    "text": "A direct lift of the opening of \"Joe Hill\" (Alfred Hayes / Earl Robinson, 1936): \"I dreamed I saw Joe Hill last night, alive as you and me\" — the labor ballad Joan Baez sang at Woodstock. Bob Dylan had already bent the same line into \"I Dreamed I Saw St. Augustine\" (1967); this song bends it once more, from saint to fallen angel. The songwriter says the line \"grabbed a handful of Joe Hill, Robert Hunter, and Bob Dylan\" and dropped in over a uke lick.",
+    "source": "[notes] for the three names; the Hayes/Robinson and Dylan lineage is [inference] but well-established",
+    "question": false
+   },
+   {
+    "id": "saint-lucifer-2",
+    "lines": "song-level / the riff",
+    "text": "The lick is \"a simple G to F to C7 back to G with a touch of swing and maybe the slightest hint of the hook from Casey Jones\" — Robert Hunter and Jerry Garcia's song, which also explains the Hunter name-check. It started life as a folk song on acoustic uke; the rock version was built up in the studio.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "saint-lucifer-3",
+    "lines": "\"He offered me a 2×4 / Sweetened naturally\"",
+    "text": "*Ask xian.* A 2×4 is a board (a bribe? a threat? \"sweetened naturally\" reads like packaging copy). If there's a specific reference, this is one Genius readers will want.",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "saint-lucifer-4",
+    "lines": "\"He handed out some anagrams\"",
+    "text": "*Ask xian:* is there an actual anagram in play (of \"Saint Lucifer\"? \"Lucifer\" ↔ \"Lucifer\" as light-bringer)? Second verse answers with \"I handed out some alibis,\" so the pairing may be purely structural.",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "saint-lucifer-5",
+    "lines": "\"Oh, Saint Lucifer! We're canceling your show\"",
+    "text": "The chorus reads the devil's fall as a cancellation — \"your show,\" \"It's bigger than you, man,\" \"It's not about you.\" Each chorus revises the verdict a little: canceled, wrapped up, finished. *Inference; check whether xian hears it that way.*",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "saint-lucifer-6",
+    "lines": "\"Now, I don't care for Lucifer / You know that to be true / But I don't care for anyone / 'Cept me and sometimes you\"",
+    "text": "The narrator disowns Lucifer and then, in the same breath, everyone else — the joke is that he's no better. Dan Brodnitz's angular piano is what anchored the songwriter's \"ragged time signatures\" here: double-time verses against a single-time hook, which drummer j.d. hanes solved with a concept that \"tied the whole song together.\"",
+    "source": "[people: Dan Brodnitz, j.d. hanes] + [inference] for the first sentence",
+    "question": false
+   },
+   {
+    "id": "saint-lucifer-7",
+    "lines": "final chorus (\"We all doin' what we can...\")",
+    "text": "The harpsichord under the last chorus was Joshua Raoul Brody's own idea; David Gans had asked him for pipe organ (\"satanically majestic\"), and he delivered both. The songwriter says he \"literally laughed out loud with glee\" hearing them in the mix, and calls this the song that \"came the furthest from solo start to rock 'n' roll finish.\"",
+    "source": "[notes] + [people: Joshua Raoul Brody]",
+    "question": false
+   },
+   {
+    "id": "saint-lucifer-8",
+    "lines": "song-level",
+    "text": "Recorded March 2023 – November 2024 at Goody Sound: Crumlish, Brodnitz, and engineer Jeremy Goody on bass for the first take; j.d. hanes's drums a month later; Robert Wade's \"gnarly\" guitar and bass overdubbed elsewhere; Brody's organ and harpsichord in July 2024; final mix November 13, 2024. Dan Brodnitz's \"hoo-hoos\" over the lick are what inspired Wade's guitar part. Released as the album's single.",
+    "source": "[session] + [notes] + [xian] (single)",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "giving-zoo-wolves-lessons-in-music",
+  "title": "Giving Zoo Wolves Lessons in Music",
+  "url": "https://genius.com/Layers-of-meta-giving-zoo-wolves-lessons-in-music-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim** (two sentences; the deadpan is the point). *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "giving-zoo-wolves-lessons-in-music-1",
+    "lines": "title / \"Giving zoo wolves lessons in music\"",
+    "text": "The title and most of the lyric are found text: on Monday, May 27, 1912 the *New York Times* ran a story about a scientist who believed wolves and other zoo animals could be taught to sing in key. The verses read like the article's headline deck (\"Phonograph emits melodies at night; some of the howlers imitate it\"). *Ask xian* to confirm how much is verbatim NYT — if it's the headline stack, say so; that's the best fact on the page.",
+    "source": "[notes] + [inference] re: headline structure",
+    "question": true
+   },
+   {
+    "id": "giving-zoo-wolves-lessons-in-music-2",
+    "lines": "\"(three notes in a scale)\" / \"(a scientist's dream)\"",
+    "text": "The parenthetical answers are David Gans's \"vocalese\" parts, added March 5, 2025, the last overdub on the song. *Ask xian:* are these phrases also from the article?",
+    "source": "[session] + question",
+    "question": true
+   },
+   {
+    "id": "giving-zoo-wolves-lessons-in-music-3",
+    "lines": "\"The first wolves howled a certain way / The call of the wolf is little changed to-day\"",
+    "text": "\"To-day,\" with the hyphen, is the 1912 spelling — a tell that the line is lifted intact.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "giving-zoo-wolves-lessons-in-music-4",
+    "lines": "song-level",
+    "text": "Cut live in one September 2023 session after Javier Navarrette laid down a shaker track to play to: Crumlish on electric uke, Robert Wade on bass, David Gans on electric guitar through his effects and looper rig, Navarrette on congas. The songwriter calls it one of the best days of the whole record. Wade had earlier recorded his own version of the song during the pre-Gans \"Reuben Kincaid\" era of the project.",
+    "source": "[people: Javier Navarrette, David Gans] + [session]",
+    "question": false
+   },
+   {
+    "id": "giving-zoo-wolves-lessons-in-music-5",
+    "lines": "bio's \"These are their stories.\"",
+    "text": "(For the bio rather than the lyric) — the *Law & Order* tagline, deadpanned onto a 1912 wolf story.",
+    "source": "[inference]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "carnegie-hill",
+  "title": "Carnegie Hill",
+  "url": "https://genius.com/Layers-of-meta-carnegie-hill-lyrics",
+  "bio": "**Recommendation: expand before posting.** The Song Note is only the epigraph — \"Real names be proof.\" —Mike Watt, 1984 — which works on the site under the lyrics but reads as a fragment alone in a Genius bio box. Proposed bio (xian to edit):\n\n> \"Real names be proof.\" —Mike Watt, 1984\n>\n> A memory song about growing up on New York's Upper East Side — Carnegie Hill is the neighborhood in the East 90s around Madison and Park — with the places and people left under their real names, per Watt. Lyricist Peter K. Hirsch, a classmate of the songwriter's youngest brother, \"gets all the references.\"\n\n*Held for xian's decision; not pasted.*",
+  "entries": [
+   {
+    "id": "carnegie-hill-1",
+    "lines": "title / \"nobody called it Carnegie Hill\"",
+    "text": "Carnegie Hill is the real-estate name for the Upper East Side blocks around Andrew Carnegie's mansion (now the Cooper Hewitt) at 91st and Fifth — a name residents of the songwriter's era didn't use, hence \"nobody called it Carnegie Hill / but I still miss Carnegie Hill.\"",
+    "source": "[inference] — the neighborhood fact is public; the \"didn't use it\" reading follows from the lyric",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-2",
+    "lines": "epigraph (bio) \"Real names be proof.\" —Mike Watt, 1984",
+    "text": "From the Minutemen's \"History Lesson – Part II\" (*Double Nickels on the Dime*, 1984): \"Our band could be your life / Real names'd be proof.\" Watt's line about a punk band naming its actual friends is the license for this song's roll call of real places and people.",
+    "source": "[inference] — attribution is solid, the framing is Loom's",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-3",
+    "lines": "\"Ice cream scoop burgers at the Jackson Hole\"",
+    "text": "Jackson Hole, the Upper East Side burger joint (Madison at 91st) famous for its fat, rounded, half-pound patties. The song returns to it in verse five for the shoestring fries.",
+    "source": "[inference] — public fact",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-4",
+    "lines": "\"Snuck out of school to Blacker & Kooby\"",
+    "text": "Blacker & Kooby, the stationery and art-supply store on Madison Avenue in the 90s — a neighborhood fixture and, per verse three, a safe place to duck into.",
+    "source": "[inference] — public fact",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-5",
+    "lines": "\"to buy a trey-bag doobie\" / \"the trey-bag pinner\" / \"a dirt-weed doobie\"",
+    "text": "A \"trey bag\" is a three-dollar bag of (bad) weed; a \"pinner\" is a skinny joint. Period slang for a teenager's budget.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-6",
+    "lines": "\"Yes I knew Robert Chambers (he was not in our class)\"",
+    "text": "Robert Chambers, the \"Preppy Killer,\" who murdered Jennifer Levin in Central Park in 1986 after a night at Dorrian's Red Hand on the Upper East Side. He moved through the same private-school circuit. The parenthetical is doing careful work: known, but not one of us.",
+    "source": "[inference] — public figure; *ask xian* how much he wants said",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-7",
+    "lines": "\"Suddenly Ty Sullivan and Randy standing there\"",
+    "text": "*Ask xian.* Real names, per the Watt rule — who were they, and is the threat implied (\"when you're not feeling safe\") something he wants explained?",
+    "source": "needs xian",
+    "question": true
+   },
+   {
+    "id": "carnegie-hill-8",
+    "lines": "\"Hurricanes from Pedro's where they never carded\"",
+    "text": "*Ask xian:* Pedro's — a bar? The Hurricane is the New Orleans rum drink. \"They didn't care if you were a minor\" — the underage-drinking verse.",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "carnegie-hill-9",
+    "lines": "\"The head of our complaint department's Helen Waite\" / \"Tipping's not a city in China\"",
+    "text": "Two classic bar-sign gags. \"If you want credit, go to Helen Waite\" (say it aloud); and \"Tipping is not a city in China\" (Tipping/Taiping). The kind of signs a 1980s teenager would have read over a bar he shouldn't have been in.",
+    "source": "[inference] — the jokes are traditional",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-10",
+    "lines": "\"PLJ playing... Billy Joel\"",
+    "text": "WPLJ, 95.5 FM, New York's rock station of the era; Billy Joel as its house sound.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "carnegie-hill-11",
+    "lines": "\"They moved that old store. It wasn't the point\"",
+    "text": "*Ask xian:* which store (Blacker & Kooby did relocate on Madison). The line concedes the song's real subject isn't the places.",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "carnegie-hill-12",
+    "lines": "song-level",
+    "text": "The band aimed for an \"AOR sound\" here — j.d. hanes's drums, Dan Brodnitz on keyboards, David Gans on a Rick Turner Renaissance guitar with harmony lines over the uke on later choruses, Lorna Kollmeyer's harmonies for \"the sweet tang of nostalgia.\" Seven sessions, December 2023 – April 2025; the last one cut uke and guitar back from the choruses to make room for the keys.",
+    "source": "[session] + [people: j.d. hanes, Lorna Kollmeyer]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "dirty-ol-sunshine",
+  "title": "Dirty Ol' Sunshine",
+  "url": "https://genius.com/Layers-of-meta-dirty-ol-sunshine-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim.** One optional tweak: \"my old New York pal Marc\" → \"Marc Stein\" if that's the same Marc who called him \"the Jerry Garcia of ukulele\" (people page) — *ask xian*. *Pasted verbatim 2026-09-10.*",
+  "entries": [
+   {
+    "id": "dirty-ol-sunshine-1",
+    "lines": "\"Dirty old sunshine / Dirty old rain\" (opening)",
+    "text": "Twenty-four \"dirty old\" things and not one verb: the song is a litany, and the songwriter says it \"ended up as a kind of a prayer.\" It started out \"a lot more fatty\" and wasn't a blues yet.",
+    "source": "[notes] + [inference] (the litany observation)",
+    "question": false
+   },
+   {
+    "id": "dirty-ol-sunshine-2",
+    "lines": "song-level / form",
+    "text": "A 16-bar blues rather than the standard 12. The songwriter's old New York friend Marc teased him about it; none of the musicians blinked.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "dirty-ol-sunshine-3",
+    "lines": "\"Dirty old Rose\"",
+    "text": "*Ask xian:* the one capitalized noun in the song. A person? (If so, it's the only real name in a lyric otherwise made of things.)",
+    "source": "[inference] — needs xian",
+    "question": true
+   },
+   {
+    "id": "dirty-ol-sunshine-4",
+    "lines": "\"Dirty old steam train / Dirty old end\"",
+    "text": "Robert Wade suggested repeating the third verse to leave room for the solos — ukulele, organ, guitar, in that order — so the \"end\" arrives twice.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "dirty-ol-sunshine-5",
+    "lines": "song-level / drums",
+    "text": "The drum track is j.d. hanes's first and only take. \"Do you want to go again?\" \"How 'bout we listen to that first take?\" ... \"I think we're good!\" He added a wood-block overdub for the second-line feel — the New Orleans parade beat the songwriter says made him \"want to second-line around the studio.\"",
+    "source": "[notes] + [people: j.d. hanes]",
+    "question": false
+   },
+   {
+    "id": "dirty-ol-sunshine-6",
+    "lines": "song-level / sound",
+    "text": "Cut in April 2023 with the four-man core all singing (Crumlish, Wade on a Les Paul, Brodnitz on electronic keyboard, Gans on bass), then rebuilt a year later: hanes's drums, Jeremy Goody re-cutting the bass, everything re-synced to the drums, the uke re-amped and — for the solo — run through a Rolly Jelly pedal.",
+    "source": "[session]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "memory-lane",
+  "title": "Memory Lane",
+  "url": "https://genius.com/Layers-of-meta-memory-lane-lyrics",
+  "bio": "**Recommendation: paste Song Notes with one edit** — first mention \"Peter\" → \"Peter K. Hirsch\" (Genius readers don't have the site's people page). Optionally append his one-line bio: co-creator and head writer of HBO Max's *HOP*, head writer of PBS's *Arthur* for 20+ years, 7 Emmys and a Peabody. *Held for xian; not pasted.*\n\n**Also fixed on Genius 2026-09-10:** Writers credit now lists Peter K. Hirsch (lyrics) alongside Christian Crumlish (music). It was Crumlish-only after creation.",
+  "entries": [
+   {
+    "id": "memory-lane-1",
+    "lines": "song-level / title",
+    "text": "The only lyric on the album not written by Christian Crumlish. Words by Peter K. Hirsch — a classmate of the songwriter's youngest brother and \"outside of blood relations, the writer I've known longest\" — from a stack of lyrics Hirsch offered up once he heard Crumlish had started writing songs. Crumlish says the words arrived with a melody, a rhythm, and a vaudeville style attached, \"somewhere between Stephen Foster and the Andrews Sisters\"; elsewhere he mentions Rudy Vallée. Hirsch once sang it to him into an answering machine.",
+    "source": "[notes] + [people: Peter K. Hirsch]",
+    "question": false
+   },
+   {
+    "id": "memory-lane-2",
+    "lines": "\"You know the concierge / Of that auberge / Still gave me a stare\"",
+    "text": "The bridge \"just fell into place when it was needed\" — the songwriter says the lyric was \"so fully realized on the page\" he could hear the music while reading it. French hotel vocabulary (auberge = inn) for a very un-French road trip.",
+    "source": "[people: Peter K. Hirsch] + [inference]",
+    "question": false
+   },
+   {
+    "id": "memory-lane-3",
+    "lines": "\"Sharing a Winston\"",
+    "text": "Winston cigarettes — the mid-century American brand, of a piece with the song's Andrews-Sisters era.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "memory-lane-4",
+    "lines": "\"...exit 10 off memory lane\"",
+    "text": "*Ask Peter via xian:* is Exit 10 a specific one (the New Jersey Turnpike's Exit 10 at Edison/Metuchen is the famous one)? The outro turns Memory Lane into a literal highway.",
+    "source": "[inference] — needs lyricist",
+    "question": true
+   },
+   {
+    "id": "memory-lane-5",
+    "lines": "song-level / instrumentation",
+    "text": "Joe Craven is credited with fiddle, bongo, \"instrument case, and mouth hat\" — the last two being exactly what they sound like: found percussion. Bass by Jeremy Goody, the album's engineer, re-cutting Bill Cassel's original part. Chosen to open the album's second side.",
+    "source": "[session] + [notes]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "the-long-haired-kings",
+  "title": "The Long Haired Kings",
+  "url": "https://genius.com/Layers-of-meta-the-long-haired-kings-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim.** *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "the-long-haired-kings-1",
+    "lines": "title / \"The long haired kings\"",
+    "text": "The *reges criniti*, \"long-haired kings,\" were the Merovingian dynasty of the Franks (5th–8th c.), whose uncut hair was the sign of royal blood — cut a Merovingian's hair and you unmade him. The songwriter confirms the lyric \"started off in the middle ages and ended up in the era of country-rock supergroups,\" and says you \"may need to read between the lines a little (no pun intended).\"",
+    "source": "[notes] + [inference] for the Merovingian identification (strong)",
+    "question": false
+   },
+   {
+    "id": "the-long-haired-kings-2",
+    "lines": "\"Of how the majors took their birthright long ago\"",
+    "text": "The hinge of the song's double meaning. The Merovingians were displaced by their own Mayors of the Palace (*maiores domus*), the Carolingians — \"majors\" — who took the kingship in 751. And in the country-rock reading, the majors are the major labels. One word carries both centuries.",
+    "source": "[inference] — the best catch in the lyric; check with xian",
+    "question": false
+   },
+   {
+    "id": "the-long-haired-kings-3",
+    "lines": "\"With a grasping hand dividin' royalties\"",
+    "text": "\"Royalties\" is the pun the whole song is built on: what kings have, and what bands fight over.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "the-long-haired-kings-4",
+    "lines": "\"pissed away the land\" → \"pissed away the band\" → \"pissed away the brand\"",
+    "text": "One word moves each chorus: land (the kingdom), band (the group), brand (the reunion-tour afterlife). The oath moves too — spoken, profane, broken.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "the-long-haired-kings-5",
+    "lines": "\"In a sea of verdigris and indigo\"",
+    "text": "Verdigris, the green of weathered copper — old crowns, old statues — against indigo, the blue of denim. Medieval and country in one line. *Inference.*",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "the-long-haired-kings-6",
+    "lines": "\"Faced the Pearly Gates with a surly grin\"",
+    "text": "*Ask xian:* any particular supergroup in mind (Eagles? CSNY? the Byrds/Burritos family tree)? Genius readers will ask.",
+    "source": "needs xian",
+    "question": true
+   },
+   {
+    "id": "the-long-haired-kings-7",
+    "lines": "song-level",
+    "text": "The first song the band recorded together (February 2023), and the newest at the time — the songwriter chose to \"learn how to record on a new song\" and hold the ones he was surer of until he had his \"studio legs.\" Rebuilt over 2024 with Myles Boisen's pedal steel, Joe Kyle Jr.'s upright bass (which gave it \"the country walk it needed\"), Joe Craven's mandolin, and Javier Navarrette's congas and shakers.",
+    "source": "[notes] + [session] + [people: Joe Kyle Jr.]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "moses-took-us-to-the-water",
+  "title": "Moses Took Us to the Water",
+  "url": "https://genius.com/Layers-of-meta-moses-took-us-to-the-water-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim.** *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "moses-took-us-to-the-water-1",
+    "lines": "\"Well now, Moses took us to the water, uh huh / ... / Like leading lambs to slaughter\"",
+    "text": "The couplet that opens and closes the song is where it started; the songwriter had those two lines \"for a while\" before deciding to retell the ten plagues from the Egyptian side. The \"us\" is Pharaoh's army — the narrator is one of the drowned.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-2",
+    "lines": "\"Turned Iteru into blood\"",
+    "text": "*Iteru* is the ancient Egyptian name for the Nile — literally \"the river.\" The first plague, from the point of view of the people who drank from it.",
+    "source": "[inference] — the Egyptian is correct; framing is Loom's",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-3",
+    "lines": "\"Well, Pharaoh made Ra angry\"",
+    "text": "The Egyptians read the plagues through their own theology: not the god of the Hebrews but Ra, the sun god, angry at Pharaoh — his own son on earth.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-4",
+    "lines": "\"And the officers of Kumat all went down\"",
+    "text": "*Kumat* — the Egyptians' own name for Egypt, \"the black land,\" after the Nile's dark silt. The songwriter has \"more recently learned that *Kumat* is a more correct pronunciation ... than *Kemet*,\" the spelling most people know.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-5",
+    "lines": "\"Six hundred chariots followed him on down\"",
+    "text": "Exodus 14:7: \"he took six hundred chosen chariots, and all the chariots of Egypt.\" The one number in the song comes straight from the text.",
+    "source": "[inference] — scriptural citation is verifiable",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-6",
+    "lines": "verses 3–8 (the plague verses)",
+    "text": "The ten plagues in canonical order — blood, frogs, lice (\"fleas\"), wild beasts (\"wild wolves\"), livestock, boils, hail and fire, locusts, darkness, the firstborn — compressed into six verses. The narrator's own firstborn dies in verse eight: \"Pharaoh's son died just the same.\"",
+    "source": "[inference] — straight from Exodus 7–12",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-7",
+    "lines": "\"All got drownded when the waves came crashing\" / \"when we all did drownd\"",
+    "text": "\"Drownded\" and \"drownd\" are folk-ballad grammar — the song is written as a talking blues with a chorus of \"uh huh / yes he did\" affirmations, the way a work song or a Lead Belly narrative would carry a Bible story.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "moses-took-us-to-the-water-8",
+    "lines": "song-level",
+    "text": "The most elaborately arranged track on the record: Dan Brodnitz's piano and David Gans's Renaissance guitar from the first session (September 2023), then Myles Boisen adding both pedal steel throughout and lap steel accents, Joe Kyle Jr.'s upright bass \"carrying us along for the shaggy dog story,\" and Joe Craven's mandolin, tambourine, and hand brushes. The breaks between stanzas were trimmed in March 2024.",
+    "source": "[session] + [people: Myles Boisen, Joe Kyle Jr.]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "slug": "some-other-time",
+  "title": "Some Other Time",
+  "url": "https://genius.com/Layers-of-meta-some-other-time-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim** (\"Yes, ukulele punk is a thing.\"). It's a one-liner but it's the right one-liner. If xian wants more, the j.d. hanes / Bill Cassel session material below is the natural expansion. *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "some-other-time-1",
+    "lines": "\"News is fake and the world is flat\"",
+    "text": "Opens on the present tense of misinformation — fake news, flat earth — and the second verse names the cure as time itself (\"your inner clock\"). *Ask xian* whether this was written as a specifically 2020s song; the session log dates the recording to January 2024.",
+    "source": "[inference] + [session]",
+    "question": true
+   },
+   {
+    "id": "some-other-time-2",
+    "lines": "\"In simple duple meter with a half-note pulse\"",
+    "text": "The song describing its own time signature — simple duple with a half-note pulse is 2/2, cut time, the punk stomp you're hearing — is the album's title concept in miniature: a layer of meta.",
+    "source": "[inference] — verify the track really is in 2/2 with xian",
+    "question": false
+   },
+   {
+    "id": "some-other-time-3",
+    "lines": "\"Let's give it up for humankind\" / \"Let's pour one out for mankind\"",
+    "text": "The two choruses disagree on purpose: the first applauds humankind, the second pours one out for it (the street ritual of spilling a drink for the dead). Humankind vs. mankind, future vs. past.",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "some-other-time-4",
+    "lines": "\"(Yeah!)\"",
+    "text": "The one word of studio banter that survived every edit, per the songwriter — Robert Wade's \"basso profundo.\" *Ask xian:* is this the line he meant?",
+    "source": "[people: Robert Wade] + [inference]",
+    "question": true
+   },
+   {
+    "id": "some-other-time-5",
+    "lines": "song-level",
+    "text": "The band the songwriter cut his teeth with: Bill Cassel on bass and vocals (his first time on a record after decades of playing — \"he is pretty damn excited!\"), Dan Brodnitz on keys, Robert Wade on guitar, j.d. hanes supplying \"the hardcore punk slam.\" The ukulele solo was given overdrive, re-amped through a Headstrong, and then given *more* distortion in a final January 2025 pass.",
+    "source": "[people: Bill Cassel, j.d. hanes] + [session]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "down-to-the-mountain",
+  "title": "Down to the Mountain",
+  "url": "https://genius.com/Layers-of-meta-down-to-the-mountain-lyrics",
+  "bio": "**Recommendation: paste Song Notes with names expanded** — \"Dan's\" → \"Dan Brodnitz's\", \"Lorna, Sarah, and Amyellyn\" → \"Lorna Kollmeyer, Sarah Gronquist, and Amyellyn Kessler\" (they sing together as Triage — worth adding). *Held for xian; not pasted.*",
+  "entries": [
+   {
+    "id": "down-to-the-mountain-1",
+    "lines": "\"I don't want to go down to the mountain / I don't want to go up to the sea\"",
+    "text": "Every direction is backwards — down to the mountain, up to the sea, later \"sail down,\" \"fly up,\" \"dive above the sky.\" The songwriter says \"there is something deeply contrary in it\"; the inversions are the contrariness made literal.",
+    "source": "[notes] + [inference]",
+    "question": false
+   },
+   {
+    "id": "down-to-the-mountain-2",
+    "lines": "\"I surrender, I surrender!\"",
+    "text": "Solo it's folk-rock; in the studio, on Dan Brodnitz's grand piano, it \"evolved into some sort of secular gospel type of thing.\" The surrender is what makes it a hymn.",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "down-to-the-mountain-3",
+    "lines": "\"Let me be / Set me free / Let me be me (oh, please, please, please)\"",
+    "text": "The chorus carries the three-part harmonies of Lorna Kollmeyer, Sarah Gronquist, and Amyellyn Kessler — who perform together as Triage and worked out the parts on their own time before the October 2024 session. The songwriter: \"I was absolutely floored.\" Amyellyn's page calls the song \"a curmudgeonly rejection of society with all its noise and strife\" that the harmonies help \"achieve lift off.\"",
+    "source": "[notes] + [people: Sarah Gronquist, Amyellyn Kessler, Lorna Kollmeyer] + [session]",
+    "question": false
+   },
+   {
+    "id": "down-to-the-mountain-4",
+    "lines": "\"Don't tell me all your secrets, talking crow!\"",
+    "text": "*Ask xian:* a specific crow (Poe's raven? a trickster figure? an actual bird)? It's the one image in the song that isn't an inversion.",
+    "source": "needs xian",
+    "question": true
+   },
+   {
+    "id": "down-to-the-mountain-5",
+    "lines": "\"Some puzzles don't have no solution / Worryin's just mind pollution\"",
+    "text": "The verse that gives the song its ethic: not knowing as a form of peace. Pairs with the last line, \"I just want to watch the world in peace.\"",
+    "source": "[inference]",
+    "question": false
+   },
+   {
+    "id": "down-to-the-mountain-6",
+    "lines": "song-level",
+    "text": "Began (June 2023) as a full-band take that was stripped back to piano and voice — \"wound up with a lovely piano-vocal track\" — and then rebuilt: Javier Navarrette's shakers, David Gans's guitar and a baritone-guitar solo, a uke solo (later cut), Myles Boisen's lap steel evolving from a \"sacred steel\" idea to \"something more ethereal,\" Joe Craven's fiddle, and the Triage harmonies.",
+    "source": "[session] + [people: Myles Boisen]",
+    "question": false
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "the-ghost-door",
+  "title": "The Ghost Door",
+  "url": "https://genius.com/Layers-of-meta-the-ghost-door-lyrics",
+  "bio": "**Recommendation: paste Song Notes verbatim.** *Pasted 2026-09-10.*",
+  "entries": [
+   {
+    "id": "the-ghost-door-1",
+    "lines": "\"I'll go ahead and close the ghost door\"",
+    "text": "A real door: \"The ghost door opens sometimes on its own and one of us has to close it when we notice. It could be the wind. However it happens, the open door reminds us of people who have gone, and some of the things they might say.\"",
+    "source": "[notes]",
+    "question": false
+   },
+   {
+    "id": "the-ghost-door-2",
+    "lines": "\"You didn't get it from the wind / He didn't get it from the wind\"",
+    "text": "The song's method: each pair of lines repeats with one word changed (you/he, more/some more, in life/and life, it's time/when it's time). The songwriter says this is the first song of his that \"does not take its shape from some familiar song\" — it \"had its own ideas about how it was supposed to go, what the rhythmic patterns needed to be.\"",
+    "source": "[notes] + [inference]",
+    "question": false
+   },
+   {
+    "id": "the-ghost-door-3",
+    "lines": "\"And when it opens up again / Uh, that's just me a-coming in\"",
+    "text": "The last lines of the album: the narrator joins the ghosts. Under them, Myles Boisen's pedal steel lands on a chord (a C13, the songwriter thinks — \"or is it a C9? I should check\") that \"lingers at the end of this album, never fully resolved, like so many things in life.\"",
+    "source": "[people: Myles Boisen] + [inference] for the first sentence",
+    "question": false
+   },
+   {
+    "id": "the-ghost-door-4",
+    "lines": "song-level",
+    "text": "December 2023: Crumlish on doubled electric uke, David Gans and Robert Wade playing acoustic guitars together, panned left and right, with Bill Cassel advising in the room. Then Boisen's pedal steel, Joe Kyle Jr.'s upright bass \"leaving open the spaces between worlds,\" and Joe Craven's bongo and shaker. Final mix January 4, 2025.",
+    "source": "[session] + [people: Joe Kyle Jr.]",
+    "question": false
+   }
+  ]
+ }
+]

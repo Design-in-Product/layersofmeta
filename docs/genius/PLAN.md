@@ -100,7 +100,12 @@ Genius's tracklist editor is drag-and-drop and ignores synthetic drags, so the
   duplicates of existing pages under variant spellings.
 
 ## Status artifact
+Review page (step 3 working surface; verdicts/notes stored in its db, readable by Loom): https://claude.ai/code/artifact/3326b709-d005-486b-a69f-2999884b735d
+
 Live working surface (kept current by Loom): https://claude.ai/code/artifact/8edc3c3a-7f02-4e3d-b844-efa137aa6ae3
+
+## Push route
+Commits from Cowork push via the host shell (osascript `do shell script`), per dispatch-git-durability. Origin is now SSH (`git@github.com:Design-in-Product/layersofmeta.git`); the stored HTTPS credential was `mediajunkie`, which lacks org write access.
 
 ## Log
 - 2026-09-10 (evening) — Bios posted (verbatim Song Notes) on All I Know, Saint Lucifer, Zoo Wolves, Long Haired Kings, Moses. Genius throttled the account ("Chill out! You're moving too fast") mid-run: Ghost Door bio typed but unsaved; Dirty Ol' Sunshine + Some Other Time not yet pasted; Carnegie Hill / Memory Lane / Down to the Mountain held for xian's edit call (see annotations/*.md Bio sections). Memory Lane Writer credit fixed to add Peter K. Hirsch (existing Genius artist). Step 2 proposals written for all 12 in annotations/; 16 people pages added to site-corpus/people/.
