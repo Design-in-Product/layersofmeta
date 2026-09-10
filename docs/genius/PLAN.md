@@ -31,9 +31,9 @@ Not a rush job. Runs in the Cowork session via Chrome, in bursts.
 | 4 | Giving Zoo Wolves Lessons in Music | https://genius.com/Layers-of-meta-giving-zoo-wolves-lessons-in-music-lyrics | ✅ | — | — |
 | 5 | Carnegie Hill | https://genius.com/Layers-of-meta-carnegie-hill-lyrics | ✅ | — | — |
 | 6 | Dirty Ol' Sunshine | https://genius.com/Layers-of-meta-dirty-ol-sunshine-lyrics | ✅ | — | — |
-| 7 | Memory Lane | ❌ not created | | | |
-| 8 | The Long Haired Kings | ❌ not created | | | |
-| 9 | Moses Took Us to the Water | ❌ not created | | | |
+| 7 | Memory Lane | https://genius.com/Layers-of-meta-memory-lane-lyrics | ✅ | — | — |
+| 8 | The Long Haired Kings | https://genius.com/Layers-of-meta-the-long-haired-kings-lyrics | ✅ | — | — |
+| 9 | Moses Took Us to the Water | https://genius.com/Layers-of-meta-moses-took-us-to-the-water-lyrics | ✅ | — | — |
 | 10 | Some Other Time | ❌ not created | | | |
 | 11 | Down to the Mountain | ❌ not created | | | |
 | 12 | The Ghost Door | ❌ not created | | | |
@@ -91,6 +91,7 @@ judgment. Loom can stage a clipboard-ready version per song on request.
 
 ## Log
 - 2026-09-10 (Step 1 running) — Carnegie Hill + Dirty Ol' Sunshine created with lyrics, full credits, Recorded At, language, album, date. Findings: artist-side Add Song form = https://genius.com/songs/new; per-instrument credits go in via Edit Metadata → "Add additional credits" (roles must already exist in Genius's list — "Electric Ukulele" doesn't, "Ukulele" does); Recorded At + Language live under Tags, Albums & Metadata. New songs land on the album with NO track number — fix once at the end via album page → Edit Tracklist. "Mark Lyrics Complete" button state unverified.
+- 2026-09-10 (cont.) — Memory Lane, The Long Haired Kings, Moses Took Us to the Water created with full credits. Created a new Genius artist entity "Joe Kyle Jr." (none existed; a bare "Joe Kyle" exists but is presumably someone else). Role-name mappings used: upright bass → "Double Bass"; electric ukulele → "Ukulele"; shakers → "Shaker"; hand brushes → "Percussion".
 - 2026-09-10 — Scouting pass done (inventory above); site corpus pulled;
   plan written. Next: xian logs into Genius in Chrome → Step 1 begins with
   Carnegie Hill.
